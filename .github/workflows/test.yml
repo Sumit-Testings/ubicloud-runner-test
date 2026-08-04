@@ -1,0 +1,14 @@
+name: Test Runner
+
+on:
+  push:
+
+jobs:
+  test:
+    runs-on: ubicloud-standard-2
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v6
+
+      - name: uname -mr
+        run: uname -mr
